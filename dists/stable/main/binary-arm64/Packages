@@ -1,0 +1,81 @@
+Package: retrorecorder
+Version: 0.1.197
+Architecture: all
+Maintainer: FreddoUK <johndoe@example.com>
+Installed-Size: 11644
+Depends: python3, python3-pip, python3-dev, python3-gi, gir1.2-gstreamer-1.0, python3-venv | python3.10-venv
+Recommends: ffmpeg, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav
+Filename: pool/main/r/retrorecorder/retrorecorder_0.1.197_all.deb
+Size: 8537612
+MD5sum: 08f674d6320d0c2781a5e862665de311
+SHA1: e4f98b8220ef5f7313ae6ffd41daeb4aa49b8a02
+SHA256: a530f5bc092b923dc40db5233e12adaab92253ef5e2de91cf50385dfe2df7cc2
+Section: video
+Priority: optional
+Homepage: https://github.com/FreddoUK/RetroRecorder
+Description: RetroRecorder PVR backend for HDMI capture (UNTESTED build)
+ RetroRecorder records HDMI gameplay to disk, splits sessions into chapters,
+ and exposes a REST + WebSocket API with a minimal web UI. Installs under
+ /opt/retrorecorder. MediaMTX and platform extras ship in umbrella packages
+ (retrorecorder-orangepi or retrorecorder-rpi4). python3-dev is required so
+ postinst can build the evdev wheel. FFmpeg is recommended (stock on Pi;
+ often Rockchip/Jellyfin on Orange Pi). Runtime state (settings.json, data/,
+ .venv/, .tools/) is preserved across upgrades.
+
+Package: retrorecorder-orangepi
+Version: 0.1.197
+Architecture: arm64
+Maintainer: FreddoUK <johndoe@example.com>
+Installed-Size: 61784
+Depends: retrorecorder (= 0.1.197), python3-gi, gir1.2-gstreamer-1.0, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-rtsp, gstreamer1.0-rockchip1, librga2, librockchip-mpp1, rockchip-multimedia-config, ca-certificates, curl, gnupg, build-essential, python3, nginx, smbclient, samba, mergerfs, unzip, network-manager, bluez
+Filename: pool/main/r/retrorecorder-orangepi/retrorecorder-orangepi_0.1.197_arm64.deb
+Size: 25046678
+MD5sum: 88f3980fb6fceac838b3c9cb14c697c4
+SHA1: 77982ac152095d9f041029b3fd0edcba7964fb8b
+SHA256: 9692b6161fa891d56b3b8ed4b76cc92016a07bc3fa72c3685ca987949f971360
+Section: video
+Priority: optional
+Homepage: https://github.com/FreddoUK/RetroRecorder
+Description: RetroRecorder Orange Pi appliance extras (umbrella)
+ Metapackage for Orange Pi HDMI-RX appliances. Depends on retrorecorder
+ (core app) plus Rockchip GStreamer/MPP, rockchip-multimedia-config
+ (udev so non-root can open /dev/mpp_service for mpph26xenc),
+ gstreamer1.0-rtsp (rtspclientsink), unzip (rclone helper), nginx,
+ smbclient, samba (appliance shares for recordings + config),
+ network-manager (Settings Wi-Fi panel), and bluez (Settings Bluetooth).
+ Ships MediaMTX v1.19.2, lab GStreamer plugins
+ plus patched rgavideoconvert, nginx :8080 throttle config, LED sudoers
+ + Wi-Fi/Bluetooth sudoers + power-key logind drop-in, and helpers for
+ Discord (Node, BtbN FFmpeg, npm ci), rclone (>=1.60 from rclone.org), and
+ jellyfin-ffmpeg7.
+ postinst enables mediamtx + nginx + panel extras and soft-installs
+ Discord/rclone/Samba pieces; seeds the Jellyfin + RetroRecorder apt sources.
+
+Package: retrorecorder-rpi4
+Version: 0.1.197
+Architecture: arm64
+Maintainer: FreddoUK <johndoe@example.com>
+Installed-Size: 60960
+Depends: retrorecorder (= 0.1.197), python3-gi, gir1.2-gstreamer-1.0, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-rtsp, ca-certificates, curl, build-essential, python3, nginx, smbclient, samba, mergerfs, unzip, network-manager, bluez
+Recommends: ffmpeg
+Filename: pool/main/r/retrorecorder-rpi4/retrorecorder-rpi4_0.1.197_arm64.deb
+Size: 24791706
+MD5sum: e03f3951a454b9a091952871a46666f2
+SHA1: fdcd2267553e1b8da98b41c1706eb986558e0fa6
+SHA256: 67c585cf4091c7408dfdd227096a313c1d5f9d6e0fba86a2ca4cb57e173118ae
+Section: video
+Priority: optional
+Homepage: https://github.com/FreddoUK/RetroRecorder
+Description: RetroRecorder Raspberry Pi 4 appliance extras (umbrella)
+ Metapackage for Pi 4 + MS2130 USB capture. Depends on retrorecorder
+ (core app) plus stock GStreamer, gstreamer1.0-rtsp (rtspclientsink),
+ unzip (rclone helper), nginx, smbclient, samba (appliance shares),
+ network-manager (Settings Wi-Fi panel), and bluez (Settings Bluetooth).
+ Ships MediaMTX v1.19.2, nginx :8080 throttle config, a
+ systemd drop-in so the app runs as rpi4, Wi-Fi/Bluetooth
+ sudoers (rr-wifi-ctl / rr-bt-ctl), and helpers for Discord (Node, BtbN
+ FFmpeg, npm ci) and rclone (>=1.60 from rclone.org).
+ No Rockchip Gst, lab plugins, Jellyfin FFmpeg, LEDs, or power-key.
+ postinst enables mediamtx + nginx, soft-installs Discord/rclone/Samba,
+ and seeds the RetroRecorder apt source for day-to-day upgrades.
+

@@ -1,0 +1,24 @@
+Package: retrorecorder
+Version: 0.1.197
+Architecture: all
+Maintainer: FreddoUK <johndoe@example.com>
+Installed-Size: 11644
+Depends: python3, python3-pip, python3-dev, python3-gi, gir1.2-gstreamer-1.0, python3-venv | python3.10-venv
+Recommends: ffmpeg, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav
+Filename: pool/main/r/retrorecorder/retrorecorder_0.1.197_all.deb
+Size: 8537612
+MD5sum: 08f674d6320d0c2781a5e862665de311
+SHA1: e4f98b8220ef5f7313ae6ffd41daeb4aa49b8a02
+SHA256: a530f5bc092b923dc40db5233e12adaab92253ef5e2de91cf50385dfe2df7cc2
+Section: video
+Priority: optional
+Homepage: https://github.com/FreddoUK/RetroRecorder
+Description: RetroRecorder PVR backend for HDMI capture (UNTESTED build)
+ RetroRecorder records HDMI gameplay to disk, splits sessions into chapters,
+ and exposes a REST + WebSocket API with a minimal web UI. Installs under
+ /opt/retrorecorder. MediaMTX and platform extras ship in umbrella packages
+ (retrorecorder-orangepi or retrorecorder-rpi4). python3-dev is required so
+ postinst can build the evdev wheel. FFmpeg is recommended (stock on Pi;
+ often Rockchip/Jellyfin on Orange Pi). Runtime state (settings.json, data/,
+ .venv/, .tools/) is preserved across upgrades.
+

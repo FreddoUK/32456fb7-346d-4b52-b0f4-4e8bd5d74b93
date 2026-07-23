@@ -1,0 +1,32 @@
+Architectures: all arm64
+Codename: stable
+Components: main
+Date: Thu, 23 Jul 2026 11:54:51 +0000
+Description: RetroRecorder appliance packages
+Label: RetroRecorder
+Origin: RetroRecorder
+Suite: stable
+MD5Sum:
+ f255dad523cec156a0601a54b721f101              200 Release
+ e05ac7e337f41dba43f403c13104d5e5             1273 main/binary-all/Packages
+ 535fc18ed6b71882e26d303350f31a2c              767 main/binary-all/Packages.gz
+ e3fc068b6a45a3302d6d50aadc214e0d             4672 main/binary-arm64/Packages
+ 01fb2b3c8df011283e25c2e546e1d1ca             1771 main/binary-arm64/Packages.gz
+SHA1:
+ 8e3497982137271bfb6c964bd352e69dfd53b922              200 Release
+ 82261a0ea36176ec302d1ff6023b664b5c378a71             1273 main/binary-all/Packages
+ 3dfa788de574d917c6634068f693fdcc5c0b08db              767 main/binary-all/Packages.gz
+ 70375ed33a18a423dcd4245d8a639d345a895ee9             4672 main/binary-arm64/Packages
+ fec5e38b2ea19275ebfe0d92f08d72cd21238c54             1771 main/binary-arm64/Packages.gz
+SHA256:
+ 5649ec6735763345d2874e523ee11b1e398fc46981c3b083659e1a18b0863b94              200 Release
+ baa80ba3669678937afcd9bef109ee96041cd637398578a384be24d7daa0edf0             1273 main/binary-all/Packages
+ fdb1c138595513e38479934a08cde646e8a696c094da8a66162f3bec09ad19d1              767 main/binary-all/Packages.gz
+ f1777bcafa723672447b447e5dd0adad3b235a02966e33a1e634eca43e13022b             4672 main/binary-arm64/Packages
+ 8e7954b7587b35360ae98ff476d390cda570f9b3fc5de5a4bf99b142b83f29cd             1771 main/binary-arm64/Packages.gz
+SHA512:
+ a6001406260565c32cac9b2d33257b96d8f13fd76e27ffc8f5b1f850d6fc65716b054c5fbf1dc39dd6f3e816d4c10fb10bfa017a080b1a4cfc0793e09ae38d1a              200 Release
+ f3d19fe400e0d867f54c5b4a1648a27bff30a2a145a92a70e7d846389c8c314111f48fab6daae892e9eb4ca7ef558656813e28ebdca06342a005e89975a3c3e6             1273 main/binary-all/Packages
+ b2fbceaa15b6948b2633e893bafd27f3bd7ca5371b7ac698338ca1b4a35b20d83887a6c5187c00851212944d2bb8083bedab574cb5d67e19ec00c7f4ce36a318              767 main/binary-all/Packages.gz
+ 873467f77ac7a5b0705e69f0c88b652e14d6b4655c8df1fd4953c07302439144e69781b80e32b43b71a5d61c8077c85080eceb3e419256e390bd7b38d61e807b             4672 main/binary-arm64/Packages
+ e08b7c882615e698e82053642c04bfdb8a4c1877a5ae6e8238d587a01fe9254c1d1b5dc886b0c467f11348c2c0e3e5bf4146f7f94ecbfa1350f6413c5c12f023             1771 main/binary-arm64/Packages.gz
